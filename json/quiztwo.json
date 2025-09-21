@@ -1,0 +1,182 @@
+[
+  {
+    "qId": 1,
+    "question": "What does CSS stand for?",
+    "anss": ["Creative Style Sheets", "Cascading Style Sheets", "Computer Style Sheets", "Colorful Style Sheets"],
+    "ans": "Cascading Style Sheets"
+  },
+  {
+    "qId": 2,
+    "question": "Which symbol is used for selecting an id in CSS?",
+    "anss": [".", "#", "*", "$"],
+    "ans": "#"
+  },
+  {
+    "qId": 3,
+    "question": "Which symbol is used for selecting a class in CSS?",
+    "anss": [".", "#", "*", "&"],
+    "ans": "."
+  },
+  {
+    "qId": 4,
+    "question": "Which property is used to change the text color?",
+    "anss": ["font-color", "color", "text-style", "background-color"],
+    "ans": "color"
+  },
+  {
+    "qId": 5,
+    "question": "Which property is used to change the background color?",
+    "anss": ["color", "bgcolor", "background-color", "background-style"],
+    "ans": "background-color"
+  },
+  {
+    "qId": 6,
+    "question": "Which property controls the size of text?",
+    "anss": ["text-size", "font-size", "font-style", "size"],
+    "ans": "font-size"
+  },
+  {
+    "qId": 7,
+    "question": "Which property is used to make text bold?",
+    "anss": ["font-weight", "text-style", "bold", "font-bold"],
+    "ans": "font-weight"
+  },
+  {
+    "qId": 8,
+    "question": "Which property is used to make text italic?",
+    "anss": ["font-style", "text-transform", "font-italic", "italic"],
+    "ans": "font-style"
+  },
+  {
+    "qId": 9,
+    "question": "Which CSS property is used to underline text?",
+    "anss": ["text-decoration", "font-decoration", "underline", "decoration"],
+    "ans": "text-decoration"
+  },
+  {
+    "qId": 10,
+    "question": "Which property is used to align text horizontally?",
+    "anss": ["align", "text-align", "font-align", "horizontal-align"],
+    "ans": "text-align"
+  },
+  {
+    "qId": 11,
+    "question": "Which property is used to align text vertically inside a line?",
+    "anss": ["text-align", "line-height", "vertical-align", "valign"],
+    "ans": "vertical-align"
+  },
+  {
+    "qId": 12,
+    "question": "Which property is used to control the spacing between lines of text?",
+    "anss": ["line-height", "letter-spacing", "word-spacing", "text-spacing"],
+    "ans": "line-height"
+  },
+  {
+    "qId": 13,
+    "question": "Which property controls the spacing between letters?",
+    "anss": ["line-height", "letter-spacing", "word-spacing", "font-spacing"],
+    "ans": "letter-spacing"
+  },
+  {
+    "qId": 14,
+    "question": "Which property controls the spacing between words?",
+    "anss": ["letter-spacing", "word-spacing", "line-height", "spacing"],
+    "ans": "word-spacing"
+  },
+  {
+    "qId": 15,
+    "question": "Which property sets the background image?",
+    "anss": ["background-image", "image", "bg-img", "background-src"],
+    "ans": "background-image"
+  },
+  {
+    "qId": 16,
+    "question": "Which property is used to prevent an element from being displayed?",
+    "anss": ["hide", "display: none", "visibility: hidden", "Both display: none and visibility: hidden"],
+    "ans": "Both display: none and visibility: hidden"
+  },
+  {
+    "qId": 17,
+    "question": "Which property makes the corners of an element rounded?",
+    "anss": ["border-style", "border-radius", "corner-radius", "round-corner"],
+    "ans": "border-radius"
+  },
+  {
+    "qId": 18,
+    "question": "Which property is used to set the size of an element’s border?",
+    "anss": ["border-size", "border-width", "border-style", "border"],
+    "ans": "border-width"
+  },
+  {
+    "qId": 19,
+    "question": "Which property sets the type of border?",
+    "anss": ["border-style", "border-width", "border-color", "border-type"],
+    "ans": "border-style"
+  },
+  {
+    "qId": 20,
+    "question": "Which property sets the color of a border?",
+    "anss": ["border-style", "border-color", "border-fill", "color"],
+    "ans": "border-color"
+  },
+  {
+    "qId": 21,
+    "question": "Which property controls the transparency of an element?",
+    "anss": ["opacity", "visibility", "alpha", "transparent"],
+    "ans": "opacity"
+  },
+  {
+    "qId": 22,
+    "question": "Which property controls the stacking order of elements?",
+    "anss": ["position", "z-index", "layer", "stack"],
+    "ans": "z-index"
+  },
+  {
+    "qId": 23,
+    "question": "Which property is used to control how an element is positioned?",
+    "anss": ["float", "position", "align", "display"],
+    "ans": "position"
+  },
+  {
+    "qId": 24,
+    "question": "Which CSS property is used to float elements?",
+    "anss": ["align", "float", "position", "move"],
+    "ans": "float"
+  },
+  {
+    "qId": 25,
+    "question": "Which property is used to make a flex container?",
+    "anss": ["display: flex", "flexbox: on", "position: flex", "container: flex"],
+    "ans": "display: flex"
+  },
+  {
+    "qId": 26,
+    "question": "Which property aligns items along the main axis in flexbox?",
+    "anss": ["align-items", "justify-content", "flex-align", "text-align"],
+    "ans": "justify-content"
+  },
+  {
+    "qId": 27,
+    "question": "Which property aligns items along the cross axis in flexbox?",
+    "anss": ["align-items", "justify-content", "align-content", "flex-align"],
+    "ans": "align-items"
+  },
+  {
+    "qId": 28,
+    "question": "Which property makes a grid container?",
+    "anss": ["display: block", "display: grid", "grid: on", "position: grid"],
+    "ans": "display: grid"
+  },
+  {
+    "qId": 29,
+    "question": "Which property sets the number of columns in a CSS grid?",
+    "anss": ["grid-columns", "grid-template-columns", "columns", "template-columns"],
+    "ans": "grid-template-columns"
+  },
+  {
+    "qId": 30,
+    "question": "Which CSS rule is used to make a website responsive?",
+    "anss": ["@media", "@responsive", "@screen", "@mobile"],
+    "ans": "@media"
+  }
+]

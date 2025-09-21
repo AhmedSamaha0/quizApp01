@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="css/all.min.css">
+        <link rel="stylesheet" href="css/bootstrap.min.css">
+        <link rel="stylesheet" href="css/style.css">
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+        <title>Quiz</title>
+    </head>
+    <body>
+        <div class="quiz-category">
+            <h2>Choose Quiz</h2>
+            <div class="quizes">
+                <div class="one ">
+                    <i class="fa-brands fa-html5"></i>
+                    <div class="info">
+                        <p>Count Question: 10</p>
+                        <p>Time For Question: 1 Minutes</p>
+                        <button class="btn" id="one">Start</button>
+                    </div>
+                </div>
+                <div class="two">
+                    <i class="fa-brands fa-css3-alt"></i>
+                    <div class="info">
+                        <p>Count Question: 10</p>
+                        <p>Time For Question: 1 Minutes</p>
+                        <button class="btn" id="two">Start</button>
+                    </div>
+                </div>
+                <div class="three ">
+                    <i class="fa-brands fa-square-js"></i>
+                    <div class="info">
+                        <p>Count Question: 10</p>
+                        <p>Time For Question: 1 Minutes</p>
+                        <button class="btn" id="three">Start</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="quiz-container">
+            <div class="side-bar">
+                <div class="icon-side-bar">
+                    <i class="fa-solid fa-bars"></i>
+                </div>
+                <div class="bullets">
+                    
+                </div>
+            </div>
+            <div class="detilas">
+                <div class="count-question">
+                    <span>1/10</span>
+                </div>
+                <div class="timer">
+                    <span>60s</span>
+                </div>
+            </div>
+            <div class="question-box">
+                <p class="question">Choose Only One Number ?</p>
+                <ul class="answers">
+                    <li>
+                        <p>One</p>
+                    </li>
+                    <li>
+                        <p>Two</p>
+                    </li>
+                    <li>
+                        <p>Three</p>
+                    </li>
+                    <li>
+                        <p>Four</p>
+                    </li>
+                </ul>
+                <button class="btn" id="btn">Next</button>
+            </div>
+        </div>
+        <div class="result">
+            <h3>Final result <i class="fa-solid fa-square-poll-vertical"></i></h3>
+            <p class="right-answer">Right Answer : <span></span> <i class="fa-solid fa-check"></i></p>
+            <p class="wrong-answer">Wrong Answer : <span></span> <i class="fa-solid fa-xmark"></i></p>
+            <p class="total">Total : <span></span>%</p>
+        </div>
+        <script src="js/main.js"></script>
+        <script src="js/all.min.js"></script>
+        <script src="js/bootstrap.bundle.min.js"></script>
+    </body>
+</html>

@@ -1,0 +1,182 @@
+[
+  {
+    "qId": 1,
+    "question": "What does HTML stand for?",
+    "anss": ["Hyper Text Markup Language", "High Text Markup Language", "Hyperlinks and Text Markup Language", "Home Tool Markup Language"],
+    "ans": "Hyper Text Markup Language"
+  },
+  {
+    "qId": 2,
+    "question": "Which HTML tag is used to define the largest heading?",
+    "anss": ["<h1>", "<heading>", "<head>", "<h6>"],
+    "ans": "<h1>"
+  },
+  {
+    "qId": 3,
+    "question": "Which tag is used to create a hyperlink in HTML?",
+    "anss": ["<a>", "<link>", "<href>", "<url>"],
+    "ans": "<a>"
+  },
+  {
+    "qId": 4,
+    "question": "Which attribute is used to define the destination URL of a link?",
+    "anss": ["src", "href", "link", "target"],
+    "ans": "href"
+  },
+  {
+    "qId": 5,
+    "question": "Which HTML tag is used to insert an image?",
+    "anss": ["<img>", "<src>", "<picture>", "<image>"],
+    "ans": "<img>"
+  },
+  {
+    "qId": 6,
+    "question": "Which attribute of <img> specifies the path of the image?",
+    "anss": ["alt", "src", "href", "path"],
+    "ans": "src"
+  },
+  {
+    "qId": 7,
+    "question": "Which HTML element is used for line breaks?",
+    "anss": ["<break>", "<lb>", "<br>", "<hr>"],
+    "ans": "<br>"
+  },
+  {
+    "qId": 8,
+    "question": "Which tag is used to display a numbered list?",
+    "anss": ["<ul>", "<ol>", "<li>", "<list>"],
+    "ans": "<ol>"
+  },
+  {
+    "qId": 9,
+    "question": "Which tag is used to display an unordered list?",
+    "anss": ["<ol>", "<ul>", "<li>", "<list>"],
+    "ans": "<ul>"
+  },
+  {
+    "qId": 10,
+    "question": "Which HTML element is used to display a table row?",
+    "anss": ["<td>", "<th>", "<tr>", "<row>"],
+    "ans": "<tr>"
+  },
+  {
+    "qId": 11,
+    "question": "Which HTML element is used to display a table data cell?",
+    "anss": ["<table>", "<td>", "<tr>", "<th>"],
+    "ans": "<td>"
+  },
+  {
+    "qId": 12,
+    "question": "Which HTML element is used to define a table header cell?",
+    "anss": ["<th>", "<thead>", "<td>", "<tr>"],
+    "ans": "<th>"
+  },
+  {
+    "qId": 13,
+    "question": "What is the correct HTML tag for inserting a line (horizontal rule)?",
+    "anss": ["<line>", "<hr>", "<br>", "<border>"],
+    "ans": "<hr>"
+  },
+  {
+    "qId": 14,
+    "question": "Which HTML tag is used to create a form?",
+    "anss": ["<form>", "<input>", "<fieldset>", "<label>"],
+    "ans": "<form>"
+  },
+  {
+    "qId": 15,
+    "question": "Which HTML tag is used to create an input field?",
+    "anss": ["<form>", "<input>", "<textarea>", "<field>"],
+    "ans": "<input>"
+  },
+  {
+    "qId": 16,
+    "question": "Which input type is used for passwords?",
+    "anss": ["text", "password", "secure", "hidden"],
+    "ans": "password"
+  },
+  {
+    "qId": 17,
+    "question": "Which input type allows selecting multiple options?",
+    "anss": ["radio", "checkbox", "select", "option"],
+    "ans": "checkbox"
+  },
+  {
+    "qId": 18,
+    "question": "Which HTML element is used for dropdown lists?",
+    "anss": ["<select>", "<option>", "<dropdown>", "<list>"],
+    "ans": "<select>"
+  },
+  {
+    "qId": 19,
+    "question": "Which tag is used to define an option inside a dropdown?",
+    "anss": ["<item>", "<option>", "<select>", "<list>"],
+    "ans": "<option>"
+  },
+  {
+    "qId": 20,
+    "question": "Which tag is used to embed a video in HTML5?",
+    "anss": ["<media>", "<video>", "<embed>", "<movie>"],
+    "ans": "<video>"
+  },
+  {
+    "qId": 21,
+    "question": "Which tag is used to embed audio in HTML5?",
+    "anss": ["<music>", "<audio>", "<sound>", "<mp3>"],
+    "ans": "<audio>"
+  },
+  {
+    "qId": 22,
+    "question": "Which HTML attribute is used to open a link in a new tab?",
+    "anss": ["href", "src", "target=\"_blank\"", "rel"],
+    "ans": "target=\"_blank\""
+  },
+  {
+    "qId": 23,
+    "question": "What is the correct tag to make text bold?",
+    "anss": ["<b>", "<bold>", "<strong>", "Both <b> and <strong>"],
+    "ans": "Both <b> and <strong>"
+  },
+  {
+    "qId": 24,
+    "question": "What is the correct tag to make text italic?",
+    "anss": ["<i>", "<italic>", "<em>", "Both <i> and <em>"],
+    "ans": "Both <i> and <em>"
+  },
+  {
+    "qId": 25,
+    "question": "Which tag is used to define a paragraph?",
+    "anss": ["<para>", "<p>", "<pg>", "<text>"],
+    "ans": "<p>"
+  },
+  {
+    "qId": 26,
+    "question": "Which HTML element is used to add a tooltip (hover text)?",
+    "anss": ["alt", "title", "hover", "tooltip"],
+    "ans": "title"
+  },
+  {
+    "qId": 27,
+    "question": "Which tag is used to group block elements in HTML?",
+    "anss": ["<section>", "<div>", "<span>", "<group>"],
+    "ans": "<div>"
+  },
+  {
+    "qId": 28,
+    "question": "Which tag is used to group inline elements in HTML?",
+    "anss": ["<div>", "<span>", "<inline>", "<p>"],
+    "ans": "<span>"
+  },
+  {
+    "qId": 29,
+    "question": "Which tag is used to define metadata about a document?",
+    "anss": ["<meta>", "<head>", "<link>", "<script>"],
+    "ans": "<meta>"
+  },
+  {
+    "qId": 30,
+    "question": "Which doctype declaration is correct for HTML5?",
+    "anss": ["<!DOCTYPE html5>", "<!DOCTYPE HTML>", "<!DOCTYPE>", "<html5>"],
+    "ans": "<!DOCTYPE HTML>"
+  }
+]

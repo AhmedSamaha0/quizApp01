@@ -1,0 +1,182 @@
+[
+  {
+    "qId": 1,
+    "question": "What does JavaScript primarily run on?",
+    "anss": ["Server", "Browser", "Database", "Compiler"],
+    "ans": "Browser"
+  },
+  {
+    "qId": 2,
+    "question": "Which symbol is used to end a statement in JavaScript?",
+    "anss": [";", ":", ".", ","],
+    "ans": ";"
+  },
+  {
+    "qId": 3,
+    "question": "Which keyword is used to declare a variable in JavaScript (ES6)?",
+    "anss": ["var", "let", "const", "All of the above"],
+    "ans": "All of the above"
+  },
+  {
+    "qId": 4,
+    "question": "Which method is used to print something to the console?",
+    "anss": ["print()", "console.print()", "console.log()", "log.print()"],
+    "ans": "console.log()"
+  },
+  {
+    "qId": 5,
+    "question": "What is the correct way to create a function in JavaScript?",
+    "anss": ["function myFunc()", "def myFunc()", "func myFunc()", "method myFunc()"],
+    "ans": "function myFunc()"
+  },
+  {
+    "qId": 6,
+    "question": "How do you call a function named myFunc?",
+    "anss": ["call myFunc", "myFunc()", "run myFunc()", "execute myFunc"],
+    "ans": "myFunc()"
+  },
+  {
+    "qId": 7,
+    "question": "Which operator is used to assign a value to a variable?",
+    "anss": ["=", "==", "===", ":"],
+    "ans": "="
+  },
+  {
+    "qId": 8,
+    "question": "Which operator checks equality without type conversion?",
+    "anss": ["=", "==", "===", "!="],
+    "ans": "==="
+  },
+  {
+    "qId": 9,
+    "question": "What will typeof [] return?",
+    "anss": ["array", "object", "list", "undefined"],
+    "ans": "object"
+  },
+  {
+    "qId": 10,
+    "question": "Which keyword is used to define a constant variable?",
+    "anss": ["var", "let", "const", "constant"],
+    "ans": "const"
+  },
+  {
+    "qId": 11,
+    "question": "Which method is used to convert a string to an integer?",
+    "anss": ["parseInt()", "parseFloat()", "Number()", "Both parseInt() and Number()"],
+    "ans": "Both parseInt() and Number()"
+  },
+  {
+    "qId": 12,
+    "question": "Which method is used to convert JSON into a JavaScript object?",
+    "anss": ["JSON.stringify()", "JSON.parse()", "parse.JSON()", "object.JSON()"],
+    "ans": "JSON.parse()"
+  },
+  {
+    "qId": 13,
+    "question": "Which method is used to convert a JavaScript object into JSON?",
+    "anss": ["JSON.stringify()", "JSON.parse()", "toJSON()", "object.stringify()"],
+    "ans": "JSON.stringify()"
+  },
+  {
+    "qId": 14,
+    "question": "What is the default value of an uninitialized variable?",
+    "anss": ["null", "undefined", "0", "empty"],
+    "ans": "undefined"
+  },
+  {
+    "qId": 15,
+    "question": "Which keyword is used to exit a loop?",
+    "anss": ["exit", "stop", "break", "return"],
+    "ans": "break"
+  },
+  {
+    "qId": 16,
+    "question": "Which keyword is used to skip one iteration in a loop?",
+    "anss": ["skip", "continue", "pass", "next"],
+    "ans": "continue"
+  },
+  {
+    "qId": 17,
+    "question": "Which array method adds an element to the end?",
+    "anss": ["push()", "pop()", "shift()", "unshift()"],
+    "ans": "push()"
+  },
+  {
+    "qId": 18,
+    "question": "Which array method removes the last element?",
+    "anss": ["push()", "pop()", "shift()", "unshift()"],
+    "ans": "pop()"
+  },
+  {
+    "qId": 19,
+    "question": "Which array method adds an element at the beginning?",
+    "anss": ["push()", "pop()", "shift()", "unshift()"],
+    "ans": "unshift()"
+  },
+  {
+    "qId": 20,
+    "question": "Which array method removes the first element?",
+    "anss": ["push()", "pop()", "shift()", "unshift()"],
+    "ans": "shift()"
+  },
+  {
+    "qId": 21,
+    "question": "Which loop is guaranteed to run at least once?",
+    "anss": ["for", "while", "do...while", "foreach"],
+    "ans": "do...while"
+  },
+  {
+    "qId": 22,
+    "question": "Which function is used to delay execution of code?",
+    "anss": ["setInterval()", "setTimeout()", "sleep()", "wait()"],
+    "ans": "setTimeout()"
+  },
+  {
+    "qId": 23,
+    "question": "Which function is used to repeatedly execute code at intervals?",
+    "anss": ["setInterval()", "setTimeout()", "loop()", "repeat()"],
+    "ans": "setInterval()"
+  },
+  {
+    "qId": 24,
+    "question": "Which method is used to join array elements into a string?",
+    "anss": ["concat()", "join()", "toString()", "combine()"],
+    "ans": "join()"
+  },
+  {
+    "qId": 25,
+    "question": "Which method is used to combine two arrays?",
+    "anss": ["concat()", "join()", "merge()", "push()"],
+    "ans": "concat()"
+  },
+  {
+    "qId": 26,
+    "question": "Which statement is used to handle exceptions?",
+    "anss": ["try...catch", "catch...throw", "error...catch", "handle...error"],
+    "ans": "try...catch"
+  },
+  {
+    "qId": 27,
+    "question": "What will typeof null return?",
+    "anss": ["null", "object", "undefined", "boolean"],
+    "ans": "object"
+  },
+  {
+    "qId": 28,
+    "question": "Which operator is used to combine conditions?",
+    "anss": ["&& and ||", "AND and OR", "& and |", "++ and --"],
+    "ans": "&& and ||"
+  },
+  {
+    "qId": 29,
+    "question": "Which built-in method returns the length of a string?",
+    "anss": ["length()", "len()", "size()", "length"],
+    "ans": "length"
+  },
+  {
+    "qId": 30,
+    "question": "Which keyword is used to declare a class in JavaScript?",
+    "anss": ["class", "object", "function", "constructor"],
+    "ans": "class"
+  }
+]
